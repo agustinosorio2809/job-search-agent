@@ -1,0 +1,6 @@
+tests/**
+docs/**
+package.json
+node_modules/**
+.git/**
+.superpowers/**
